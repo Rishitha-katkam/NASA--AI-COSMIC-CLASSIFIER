@@ -1,0 +1,19 @@
+{
+    "algorithm": "K-Means",
+    "clusters": 4,
+    "random_state": 42,
+    "training_samples": 6488,
+    "features": [
+        "log_radius",
+        "log_orbital_period",
+        "log_stellar_flux",
+        "stellar_temperature"
+    ],
+    "silhouette_score": 0.41665934464149074,
+    "cluster_counts": {
+        "0": 4009,
+        "1": 1031,
+        "2": 15,
+        "3": 1433
+    }
+}
